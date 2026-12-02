@@ -1,0 +1,12 @@
+reading_id,sensor,value,z_score
+107,temperature_c,72.75,3.26
+120,temperature_c,78.31,7.93
+121,temperature_c,77.39,3.85
+260,temperature_c,80.26,13.95
+360,temperature_c,72.44,3.14
+362,temperature_c,73.73,4.46
+410,temperature_c,80.12,10.13
+190,vibration_mm_s,0.875,11.2
+191,vibration_mm_s,0.929,5.51
+192,vibration_mm_s,0.914,3.63
+330,vibration_mm_s,0.89,22.38
